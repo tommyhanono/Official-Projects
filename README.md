@@ -17,3 +17,11 @@ Hub de productos oficiales en producción.
 | Repo | Descripción |
 |------|-------------|
 | [studytrack](https://github.com/tommyhanono/studytrack) | StudyTrack PWA — Judaicas y Materias Regulares |
+
+---
+
+## 💰 Finanzas
+
+| Repo | Descripción | Live |
+|------|-------------|------|
+| [finance-management](https://github.com/tommyhanono/finance-management) | Finance Management — Personal expense & income tracker PWA | [🔗 App](https://tommyhanono.github.io/finance-management/) |
